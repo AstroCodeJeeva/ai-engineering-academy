@@ -1,0 +1,1512 @@
+{
+  "lessons": [
+    {
+      "day": 1,
+      "title": "Print, variables and types",
+      "explanation": "A program executes instructions. print displays values; a variable is a name referring to a value. Text is quoted, numbers are not. Use type() to inspect values.",
+      "example": "name = \"Arun\"\nage = 21\nprint(\"Name:\", name)\nprint(type(age))",
+      "exercise": "Create a student profile with name, age, course and career goal. Calculate 25 * 4 in a print statement.",
+      "hint": "Use one print per line. Quoted arithmetic is text.",
+      "quiz": [
+        {
+          "question": "What does print(5 + 5) display?",
+          "options": [
+            "10",
+            "5 + 5",
+            "Error"
+          ],
+          "answer": 0,
+          "explanation": "Without quotes Python evaluates arithmetic."
+        },
+        {
+          "question": "Which line prints the literal text 10 + 5?",
+          "options": [
+            "print(10 + 5)",
+            "print(\"10 + 5\")",
+            "print(10)"
+          ],
+          "answer": 1,
+          "explanation": "Quotes represent text."
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "title": "Input and conversion",
+      "explanation": "input() returns text. int() converts integer text and float() converts decimal text. A failed conversion raises ValueError.",
+      "example": "name = input(\"Name: \")\nmarks = int(input(\"Marks: \"))\nprint(name, marks + 5)",
+      "exercise": "Ask for three subject marks and display their sum and average.",
+      "hint": "Convert each input before arithmetic.",
+      "quiz": [
+        {
+          "question": "What type does input() return?",
+          "options": [
+            "int",
+            "str",
+            "bool"
+          ],
+          "answer": 1,
+          "explanation": "Input always returns a string unless converted."
+        },
+        {
+          "question": "What does int(\"21\") + 1 return?",
+          "options": [
+            "22",
+            "211",
+            "Error"
+          ],
+          "answer": 0,
+          "explanation": "Convert text to an integer before addition."
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "title": "Operators",
+      "explanation": "Use +, -, *, /, //, %, **. Comparisons return bool; and, or, not combine conditions. Parentheses make precedence explicit.",
+      "example": "price = 120\nquantity = 3\nprint(price * quantity)\nprint(10 % 3)",
+      "exercise": "Build a shopping bill calculator with quantity and discount percentage.",
+      "hint": "Subtract the calculated discount from the subtotal.",
+      "quiz": [
+        {
+          "question": "What is 10 % 3?",
+          "options": [
+            "3",
+            "0",
+            "1"
+          ],
+          "answer": 2,
+          "explanation": "Modulo returns the remainder."
+        },
+        {
+          "question": "What is 7 // 2?",
+          "options": [
+            "3.5",
+            "4",
+            "3"
+          ],
+          "answer": 2,
+          "explanation": "Floor division returns 3."
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "title": "Decisions",
+      "explanation": "if tests a condition. elif checks alternatives; else handles all remaining cases. Indentation defines blocks.",
+      "example": "marks = 75\nif marks >= 80:\n    print(\"A\")\nelif marks >= 60:\n    print(\"B\")\nelse:\n    print(\"C\")",
+      "exercise": "Build a grade calculator with invalid-mark handling for values outside 0–100.",
+      "hint": "Check invalid marks first, then thresholds from largest to smallest.",
+      "quiz": [
+        {
+          "question": "Which keyword handles remaining cases?",
+          "options": [
+            "else",
+            "for",
+            "def"
+          ],
+          "answer": 0,
+          "explanation": "else executes when previous conditions fail."
+        },
+        {
+          "question": "Why check invalid marks before grade thresholds?",
+          "options": [
+            "To sort marks",
+            "To reject out-of-range values",
+            "To print twice"
+          ],
+          "answer": 1,
+          "explanation": "Invalid inputs should not receive a grade."
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "title": "For loops",
+      "explanation": "A for loop visits each item in an iterable. range(n) produces integers from zero through n-1.",
+      "example": "for i in range(1, 6):\n    print(i, i * i)",
+      "exercise": "Print a multiplication table from 1 to 10 for a number entered by the user.",
+      "hint": "Use range(1, 11).",
+      "quiz": [
+        {
+          "question": "How many iterations does range(5) produce?",
+          "options": [
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": 1,
+          "explanation": "The stop value is excluded."
+        },
+        {
+          "question": "Which range prints 1 through 10?",
+          "options": [
+            "range(1, 11)",
+            "range(10)",
+            "range(1, 10)"
+          ],
+          "answer": 0,
+          "explanation": "The stop is excluded."
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "title": "While loops",
+      "explanation": "while repeats as long as a condition is true. Update the condition inside the loop to avoid infinite loops.",
+      "example": "count = 3\nwhile count > 0:\n    print(count)\n    count -= 1",
+      "exercise": "Create a guessing game with at most five guesses.",
+      "hint": "Use a counter and break on success.",
+      "quiz": [
+        {
+          "question": "What can happen if the condition never changes?",
+          "options": [
+            "SyntaxError",
+            "Automatic stop",
+            "Infinite loop"
+          ],
+          "answer": 2,
+          "explanation": "A true condition keeps the loop running."
+        },
+        {
+          "question": "What does break do in a loop?",
+          "options": [
+            "Restarts the loop",
+            "Skips a function",
+            "Exits the nearest loop"
+          ],
+          "answer": 2,
+          "explanation": "break exits the innermost loop."
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "title": "Week 1 review",
+      "explanation": "Recall variables, conversion, decisions and loops. Test normal, boundary and invalid input.",
+      "example": "for n in range(1, 6):\n    if n % 2 == 0:\n        print(n, \"even\")",
+      "exercise": "Without copying: build a marks calculator and a multiplication table. Explain both aloud.",
+      "hint": "Write pseudocode first, then translate each step.",
+      "quiz": [
+        {
+          "question": "Which expression tests evenness?",
+          "options": [
+            "n % 2 == 0",
+            "n / 2 == 0",
+            "n == 2"
+          ],
+          "answer": 0,
+          "explanation": "Even integers have zero remainder when divided by two."
+        },
+        {
+          "question": "What is int(\"4\") * 3?",
+          "options": [
+            "444",
+            "12",
+            "43"
+          ],
+          "answer": 1,
+          "explanation": "Converted integer arithmetic yields 12."
+        },
+        {
+          "question": "What does print(5 + 5) display?",
+          "options": [
+            "10",
+            "5 + 5",
+            "Error"
+          ],
+          "answer": 0,
+          "explanation": "Without quotes Python evaluates arithmetic."
+        },
+        {
+          "question": "What type does input() return?",
+          "options": [
+            "int",
+            "str",
+            "bool"
+          ],
+          "answer": 1,
+          "explanation": "Input always returns a string unless converted."
+        },
+        {
+          "question": "What is 10 % 3?",
+          "options": [
+            "3",
+            "0",
+            "1"
+          ],
+          "answer": 2,
+          "explanation": "Modulo returns the remainder."
+        },
+        {
+          "question": "Which keyword handles remaining cases?",
+          "options": [
+            "else",
+            "for",
+            "def"
+          ],
+          "answer": 0,
+          "explanation": "else executes when previous conditions fail."
+        },
+        {
+          "question": "How many iterations does range(5) produce?",
+          "options": [
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": 1,
+          "explanation": "The stop value is excluded."
+        },
+        {
+          "question": "What can happen if the condition never changes?",
+          "options": [
+            "SyntaxError",
+            "Automatic stop",
+            "Infinite loop"
+          ],
+          "answer": 2,
+          "explanation": "A true condition keeps the loop running."
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "title": "Strings",
+      "explanation": "Strings are immutable sequences. Indexing starts at zero; slicing excludes the stop index. lower() returns a new string.",
+      "example": "word = \"Python\"\nprint(word[0])\nprint(word[::-1])\nprint(word.lower())",
+      "exercise": "Create a palindrome checker ignoring case and spaces.",
+      "hint": "Normalize text before comparing with its reverse.",
+      "quiz": [
+        {
+          "question": "What does s[::-1] do?",
+          "options": [
+            "Sorts s",
+            "Reverses s",
+            "Deletes s"
+          ],
+          "answer": 1,
+          "explanation": "A step of -1 traverses the string backwards."
+        },
+        {
+          "question": "What is \"Python\"[0]?",
+          "options": [
+            "P",
+            "y",
+            "n"
+          ],
+          "answer": 0,
+          "explanation": "Indexing starts at zero."
+        }
+      ]
+    },
+    {
+      "day": 9,
+      "title": "Lists",
+      "explanation": "Lists are ordered and mutable. append adds an item; len counts items. Indexes start at zero.",
+      "example": "marks = [70, 85, 90]\nmarks.append(80)\nprint(sum(marks) / len(marks))",
+      "exercise": "Read five marks and display minimum, maximum and average.",
+      "hint": "Start with an empty list and append each converted input.",
+      "quiz": [
+        {
+          "question": "Which method adds one item?",
+          "options": [
+            "add",
+            "inserted",
+            "append"
+          ],
+          "answer": 2,
+          "explanation": "append adds a single item at the end."
+        },
+        {
+          "question": "What is len([2, 4, 6])?",
+          "options": [
+            "2",
+            "6",
+            "3"
+          ],
+          "answer": 2,
+          "explanation": "There are three items."
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "title": "Tuples and sets",
+      "explanation": "Tuples are immutable sequences; sets store unique hashable values without a guaranteed iteration order.",
+      "example": "point = (2, 3)\nvalues = [1, 1, 2, 3]\nprint(set(values))",
+      "exercise": "Remove duplicate student IDs and report the number of unique IDs.",
+      "hint": "Convert your list to a set.",
+      "quiz": [
+        {
+          "question": "Which structure removes duplicate values?",
+          "options": [
+            "set",
+            "tuple",
+            "str"
+          ],
+          "answer": 0,
+          "explanation": "A set contains unique elements."
+        },
+        {
+          "question": "Can a tuple item be reassigned?",
+          "options": [
+            "Yes",
+            "No",
+            "Only integers"
+          ],
+          "answer": 1,
+          "explanation": "Tuples are immutable."
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "title": "Dictionaries",
+      "explanation": "A dictionary maps unique keys to values. get() can provide a default for missing keys.",
+      "example": "student = {\"name\": \"Arun\", \"marks\": 80}\nprint(student.get(\"name\"))\nstudent[\"marks\"] = 90",
+      "exercise": "Create a student record and allow marks to be updated.",
+      "hint": "Choose descriptive string keys.",
+      "quiz": [
+        {
+          "question": "What does a dictionary map?",
+          "options": [
+            "Indices only",
+            "Keys to values",
+            "Files to folders"
+          ],
+          "answer": 1,
+          "explanation": "Dictionaries associate keys with values."
+        },
+        {
+          "question": "What does {} create?",
+          "options": [
+            "Empty dictionary",
+            "Empty set",
+            "Empty tuple"
+          ],
+          "answer": 0,
+          "explanation": "Empty braces create a dictionary."
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "title": "Nested loops",
+      "explanation": "A nested loop repeats the inner loop for each outer iteration. Trace small inputs by hand.",
+      "example": "for row in range(1, 4):\n    for col in range(row):\n        print(\"*\", end=\"\")\n    print()",
+      "exercise": "Print a triangle of stars with a user-selected height.",
+      "hint": "Use the outer loop for rows and the inner loop for columns.",
+      "quiz": [
+        {
+          "question": "For 3 outer and 4 inner iterations, how many inner executions?",
+          "options": [
+            "7",
+            "3",
+            "12"
+          ],
+          "answer": 2,
+          "explanation": "Multiply outer and inner counts."
+        },
+        {
+          "question": "How many stars appear in the sample?",
+          "options": [
+            "3",
+            "9",
+            "6"
+          ],
+          "answer": 2,
+          "explanation": "Rows have 1 + 2 + 3 stars."
+        }
+      ]
+    },
+    {
+      "day": 13,
+      "title": "Logical problem-solving",
+      "explanation": "Break a problem into inputs, rules, outputs and edge cases. A prime is an integer greater than one with no positive divisors except one and itself.",
+      "example": "n = 7\nis_prime = n > 1\nfor d in range(2, n):\n    if n % d == 0:\n        is_prime = False\n        break\nprint(is_prime)",
+      "exercise": "Write a prime checker, then test 0, 1, 2, 9 and 17.",
+      "hint": "Check n > 1 before looking for factors.",
+      "quiz": [
+        {
+          "question": "Is 1 prime?",
+          "options": [
+            "No",
+            "Yes",
+            "Sometimes"
+          ],
+          "answer": 0,
+          "explanation": "A prime must have exactly two positive divisors."
+        },
+        {
+          "question": "Which is prime?",
+          "options": [
+            "9",
+            "17",
+            "21"
+          ],
+          "answer": 1,
+          "explanation": "17 has no positive divisors except 1 and 17."
+        }
+      ]
+    },
+    {
+      "day": 14,
+      "title": "Week 2 review",
+      "explanation": "Choose structures based on requirements: list for order, set for uniqueness, dictionary for lookup.",
+      "example": "words = [\"ai\", \"python\", \"ai\"]\ncounts = {}\nfor word in words:\n    counts[word] = counts.get(word, 0) + 1\nprint(counts)",
+      "exercise": "Count occurrences of every word in an input sentence and display the most frequent word.",
+      "hint": "Split the sentence, then accumulate counts in a dictionary.",
+      "quiz": [
+        {
+          "question": "Which structure stores word counts naturally?",
+          "options": [
+            "tuple",
+            "dict",
+            "float"
+          ],
+          "answer": 1,
+          "explanation": "Keys are words and values are counts."
+        },
+        {
+          "question": "Which operation creates a list of words?",
+          "options": [
+            "sentence.split()",
+            "sentence.sort()",
+            "int(sentence)"
+          ],
+          "answer": 0,
+          "explanation": "split separates on whitespace by default."
+        },
+        {
+          "question": "What does s[::-1] do?",
+          "options": [
+            "Sorts s",
+            "Reverses s",
+            "Deletes s"
+          ],
+          "answer": 1,
+          "explanation": "A step of -1 traverses the string backwards."
+        },
+        {
+          "question": "Which method adds one item?",
+          "options": [
+            "add",
+            "inserted",
+            "append"
+          ],
+          "answer": 2,
+          "explanation": "append adds a single item at the end."
+        },
+        {
+          "question": "Which structure removes duplicate values?",
+          "options": [
+            "set",
+            "tuple",
+            "str"
+          ],
+          "answer": 0,
+          "explanation": "A set contains unique elements."
+        },
+        {
+          "question": "What does a dictionary map?",
+          "options": [
+            "Indices only",
+            "Keys to values",
+            "Files to folders"
+          ],
+          "answer": 1,
+          "explanation": "Dictionaries associate keys with values."
+        },
+        {
+          "question": "For 3 outer and 4 inner iterations, how many inner executions?",
+          "options": [
+            "7",
+            "3",
+            "12"
+          ],
+          "answer": 2,
+          "explanation": "Multiply outer and inner counts."
+        },
+        {
+          "question": "Is 1 prime?",
+          "options": [
+            "No",
+            "Yes",
+            "Sometimes"
+          ],
+          "answer": 0,
+          "explanation": "A prime must have exactly two positive divisors."
+        }
+      ]
+    },
+    {
+      "day": 15,
+      "title": "Functions",
+      "explanation": "Functions group reusable behavior. def creates a function; return sends a value back to the caller.",
+      "example": "def square(n):\n    return n * n\n\nprint(square(5))",
+      "exercise": "Build a modular calculator using one function per operation.",
+      "hint": "Separate computation from input and output.",
+      "quiz": [
+        {
+          "question": "Which keyword defines a function?",
+          "options": [
+            "class",
+            "function",
+            "def"
+          ],
+          "answer": 2,
+          "explanation": "Python uses def."
+        },
+        {
+          "question": "What does square(4) return in the example?",
+          "options": [
+            "4",
+            "8",
+            "16"
+          ],
+          "answer": 2,
+          "explanation": "4 multiplied by 4 equals 16."
+        }
+      ]
+    },
+    {
+      "day": 16,
+      "title": "Parameters and return",
+      "explanation": "Parameters are names in a definition; arguments are actual values passed. return is different from print.",
+      "example": "def total(price, quantity=1):\n    return price * quantity\n\nbill = total(50, 3)\nprint(bill)",
+      "exercise": "Write a function calculating final salary after a percentage deduction.",
+      "hint": "Return the calculated value so callers can reuse it.",
+      "quiz": [
+        {
+          "question": "What does return do?",
+          "options": [
+            "Sends a value to caller",
+            "Always prints",
+            "Starts a loop"
+          ],
+          "answer": 0,
+          "explanation": "return exits the function and returns a value."
+        },
+        {
+          "question": "What is total(50) in the sample?",
+          "options": [
+            "0",
+            "50",
+            "Error"
+          ],
+          "answer": 1,
+          "explanation": "The default quantity is 1."
+        }
+      ]
+    },
+    {
+      "day": 17,
+      "title": "Scope",
+      "explanation": "Local names live within a function call. Avoid unnecessary global state; pass values explicitly.",
+      "example": "def greet(name):\n    message = \"Hello \" + name\n    return message\n\nprint(greet(\"MCA\"))",
+      "exercise": "Refactor a program with global variables into functions accepting arguments.",
+      "hint": "Return results rather than modifying global variables.",
+      "quiz": [
+        {
+          "question": "Where is message defined in this sample?",
+          "options": [
+            "Every module",
+            "Inside greet",
+            "Database"
+          ],
+          "answer": 1,
+          "explanation": "message is a local variable."
+        },
+        {
+          "question": "What happens when using a local name outside its function if no global name exists?",
+          "options": [
+            "NameError",
+            "Always None",
+            "Automatic export"
+          ],
+          "answer": 0,
+          "explanation": "The name is not defined in the outer scope."
+        }
+      ]
+    },
+    {
+      "day": 18,
+      "title": "Exceptions",
+      "explanation": "try encloses code that may fail; except handles specified exceptions. Avoid catching everything silently.",
+      "example": "try:\n    number = int(input(\"Number: \"))\n    print(number)\nexcept ValueError:\n    print(\"Enter a whole number\")",
+      "exercise": "Write a safe division calculator handling invalid text and zero division.",
+      "hint": "Catch ValueError and ZeroDivisionError separately.",
+      "quiz": [
+        {
+          "question": "Which exception is raised by int(\"abc\")?",
+          "options": [
+            "IndexError",
+            "KeyError",
+            "ValueError"
+          ],
+          "answer": 2,
+          "explanation": "The string cannot be interpreted as an integer."
+        },
+        {
+          "question": "What error is raised by 5 / 0?",
+          "options": [
+            "ValueError",
+            "KeyError",
+            "ZeroDivisionError"
+          ],
+          "answer": 2,
+          "explanation": "Division by zero raises this exception."
+        }
+      ]
+    },
+    {
+      "day": 19,
+      "title": "File handling",
+      "explanation": "Use with open(...) to close files automatically. Specify UTF-8 for text. w overwrites, a appends, r reads.",
+      "example": "with open(\"notes.txt\", \"w\", encoding=\"utf-8\") as f:\n    f.write(\"Python notes\\n\")\nwith open(\"notes.txt\", encoding=\"utf-8\") as f:\n    print(f.read())",
+      "exercise": "Create a notes tool that appends text then displays all notes.",
+      "hint": "Use append mode to preserve existing notes. Browser files are temporary.",
+      "quiz": [
+        {
+          "question": "Which mode appends?",
+          "options": [
+            "a",
+            "w",
+            "r"
+          ],
+          "answer": 0,
+          "explanation": "Append mode writes after existing content."
+        },
+        {
+          "question": "Which mode overwrites an existing file?",
+          "options": [
+            "r",
+            "w",
+            "a"
+          ],
+          "answer": 1,
+          "explanation": "w truncates the file when opened."
+        }
+      ]
+    },
+    {
+      "day": 20,
+      "title": "Modules and packages",
+      "explanation": "A module is a Python file containing reusable code. import makes a module available. Packages organize modules.",
+      "example": "import math\nprint(math.sqrt(81))\nprint(math.pi)",
+      "exercise": "Write a reusable temperature conversion function in a separate Python file using VS Code.",
+      "hint": "Import the function by its module filename without .py.",
+      "quiz": [
+        {
+          "question": "Which statement loads a module?",
+          "options": [
+            "return",
+            "import",
+            "while"
+          ],
+          "answer": 1,
+          "explanation": "import loads a module."
+        },
+        {
+          "question": "What is math.sqrt(81)?",
+          "options": [
+            "9.0",
+            "81",
+            "8.1"
+          ],
+          "answer": 0,
+          "explanation": "Square root of 81 is 9."
+        }
+      ]
+    },
+    {
+      "day": 21,
+      "title": "Week 3 review",
+      "explanation": "Combine functions, validation and file operations. Keep input/output separate from business logic.",
+      "example": "def average(values):\n    if not values:\n        raise ValueError(\"No values\")\n    return sum(values) / len(values)\n\nprint(average([80, 90]))",
+      "exercise": "Build a menu-driven notes application with add, display and exit actions.",
+      "hint": "Create functions for add and display, and a loop for the menu.",
+      "quiz": [
+        {
+          "question": "Why separate functions?",
+          "options": [
+            "To make all code slower",
+            "To avoid variables",
+            "Reuse and easier testing"
+          ],
+          "answer": 2,
+          "explanation": "Small focused functions are easier to test and reuse."
+        },
+        {
+          "question": "What happens for average([]) in the sample?",
+          "options": [
+            "0",
+            "NaN",
+            "ValueError"
+          ],
+          "answer": 2,
+          "explanation": "The function explicitly raises ValueError."
+        },
+        {
+          "question": "Which keyword defines a function?",
+          "options": [
+            "class",
+            "function",
+            "def"
+          ],
+          "answer": 2,
+          "explanation": "Python uses def."
+        },
+        {
+          "question": "What does return do?",
+          "options": [
+            "Sends a value to caller",
+            "Always prints",
+            "Starts a loop"
+          ],
+          "answer": 0,
+          "explanation": "return exits the function and returns a value."
+        },
+        {
+          "question": "Where is message defined in this sample?",
+          "options": [
+            "Every module",
+            "Inside greet",
+            "Database"
+          ],
+          "answer": 1,
+          "explanation": "message is a local variable."
+        },
+        {
+          "question": "Which exception is raised by int(\"abc\")?",
+          "options": [
+            "IndexError",
+            "KeyError",
+            "ValueError"
+          ],
+          "answer": 2,
+          "explanation": "The string cannot be interpreted as an integer."
+        },
+        {
+          "question": "Which mode appends?",
+          "options": [
+            "a",
+            "w",
+            "r"
+          ],
+          "answer": 0,
+          "explanation": "Append mode writes after existing content."
+        },
+        {
+          "question": "Which statement loads a module?",
+          "options": [
+            "return",
+            "import",
+            "while"
+          ],
+          "answer": 1,
+          "explanation": "import loads a module."
+        }
+      ]
+    },
+    {
+      "day": 22,
+      "title": "Classes and objects",
+      "explanation": "A class is a blueprint; an instance is a concrete object. Methods operate on object state through self.",
+      "example": "class Student:\n    def greet(self):\n        return \"Hello\"\n\ns = Student()\nprint(s.greet())",
+      "exercise": "Define a Book class with a method returning a description.",
+      "hint": "Define methods inside the class indentation.",
+      "quiz": [
+        {
+          "question": "What is an instance?",
+          "options": [
+            "An object created from a class",
+            "A loop",
+            "A file path"
+          ],
+          "answer": 0,
+          "explanation": "An instance is a specific object."
+        },
+        {
+          "question": "Which expression creates a Student object?",
+          "options": [
+            "class Student",
+            "Student()",
+            "def Student"
+          ],
+          "answer": 1,
+          "explanation": "Calling the class constructs an instance."
+        }
+      ]
+    },
+    {
+      "day": 23,
+      "title": "Constructors and attributes",
+      "explanation": "__init__ initializes instance attributes. self refers to the current instance. Validate values before mutating state.",
+      "example": "class Account:\n    def __init__(self, balance):\n        self.balance = balance\n    def deposit(self, amount):\n        if amount > 0:\n            self.balance += amount\n\na = Account(100)\na.deposit(50)\nprint(a.balance)",
+      "exercise": "Build an account simulation with deposit and safe withdrawal.",
+      "hint": "Reject negative amounts and withdrawals above balance.",
+      "quiz": [
+        {
+          "question": "What does self represent?",
+          "options": [
+            "The operating system",
+            "Current instance",
+            "All instances together"
+          ],
+          "answer": 1,
+          "explanation": "self is the object receiving the method call."
+        },
+        {
+          "question": "What balance is printed in the sample?",
+          "options": [
+            "150",
+            "100",
+            "50"
+          ],
+          "answer": 0,
+          "explanation": "The deposit adds 50 to 100."
+        }
+      ]
+    },
+    {
+      "day": 24,
+      "title": "Debugging and testing",
+      "explanation": "Read tracebacks, reproduce bugs, isolate the failing expression and add tests. assert checks expectations in development tests.",
+      "example": "def add(a, b):\n    return a + b\n\nassert add(2, 3) == 5\nassert add(-1, 1) == 0\nprint(\"Tests passed\")",
+      "exercise": "Write three tests for your salary or grade calculator, including a boundary case.",
+      "hint": "Use known input and independently calculated expected output.",
+      "quiz": [
+        {
+          "question": "What is a test assertion?",
+          "options": [
+            "A comment",
+            "A password",
+            "A check of expected behavior"
+          ],
+          "answer": 2,
+          "explanation": "Assertions check an expected condition."
+        },
+        {
+          "question": "What does a failing assert raise?",
+          "options": [
+            "ValueError",
+            "NameError",
+            "AssertionError"
+          ],
+          "answer": 2,
+          "explanation": "A false assertion raises AssertionError."
+        }
+      ]
+    },
+    {
+      "day": 25,
+      "title": "Git fundamentals",
+      "explanation": "Git records snapshots of tracked files. Stage intended changes, commit with a meaningful message, inspect status. Run Git in VS Code terminal, not the Python runner.",
+      "example": "print(\"Use VS Code terminal: git init, git status, git add day01.py, git commit -m \\\"Add first lesson\\\"\")",
+      "exercise": "Initialize a local Git repository for your lesson files and commit one change.",
+      "hint": "Install Git first; set user.name and user.email if required. Never commit secrets.",
+      "quiz": [
+        {
+          "question": "Which command saves a snapshot?",
+          "options": [
+            "git commit",
+            "git status",
+            "git init"
+          ],
+          "answer": 0,
+          "explanation": "commit creates a snapshot of staged changes."
+        },
+        {
+          "question": "Which command inspects changed files?",
+          "options": [
+            "git push",
+            "git status",
+            "git clone"
+          ],
+          "answer": 1,
+          "explanation": "git status shows staged and unstaged changes."
+        }
+      ]
+    },
+    {
+      "day": 26,
+      "title": "GitHub",
+      "explanation": "GitHub hosts repositories. A README explains setup and purpose. Push only reviewed files; use .gitignore for secrets.",
+      "example": "print(\"Create a GitHub repository, then follow its push instructions.\")",
+      "exercise": "Publish your Python practice repository with a README and .gitignore.",
+      "hint": "Use a private repo if it contains personal details. Never commit .env.",
+      "quiz": [
+        {
+          "question": "What file documents your project?",
+          "options": [
+            ".env",
+            "README.md",
+            "password.txt"
+          ],
+          "answer": 1,
+          "explanation": "README.md explains a repository."
+        },
+        {
+          "question": "Which file pattern helps exclude secrets?",
+          "options": [
+            ".env in .gitignore",
+            "README in .gitignore",
+            "password in README"
+          ],
+          "answer": 0,
+          "explanation": "Ignore secret files before staging; remove already tracked secrets separately."
+        }
+      ]
+    },
+    {
+      "day": 27,
+      "title": "Expense tracker design",
+      "explanation": "Define data fields and user stories before coding. Represent expenses with amount, category and date. For real currency use Decimal or integer paise.",
+      "example": "expense = {\"amount_paise\": 12500, \"category\": \"Food\"}\nprint(expense)",
+      "exercise": "Write requirements for add expense, list expenses and category totals.",
+      "hint": "Define what should happen for invalid or missing amounts.",
+      "quiz": [
+        {
+          "question": "Which representation avoids binary float rounding for paise?",
+          "options": [
+            "float only",
+            "string only",
+            "Integer paise"
+          ],
+          "answer": 2,
+          "explanation": "Integer paise stores exact minor currency units."
+        },
+        {
+          "question": "What is ₹125 expressed in integer paise?",
+          "options": [
+            "125",
+            "1250",
+            "12500"
+          ],
+          "answer": 2,
+          "explanation": "One rupee equals 100 paise."
+        }
+      ]
+    },
+    {
+      "day": 28,
+      "title": "Expense tracker implementation",
+      "explanation": "Separate storage, validation and reporting. JSON can persist simple records in a local prototype.",
+      "example": "expenses = [{\"amount_paise\": 10000, \"category\": \"Food\"}]\ndef total(items):\n    return sum(item[\"amount_paise\"] for item in items)\nprint(total(expenses))",
+      "exercise": "Implement add, list, total and JSON saving for an expense tracker.",
+      "hint": "Use a list of dictionaries; validate every amount before appending.",
+      "quiz": [
+        {
+          "question": "Where should validation occur?",
+          "options": [
+            "Before storing",
+            "Only after deployment",
+            "Never"
+          ],
+          "answer": 0,
+          "explanation": "Reject invalid inputs before they enter storage."
+        },
+        {
+          "question": "What should total([]) return in the sample?",
+          "options": [
+            "Error",
+            "0",
+            "None"
+          ],
+          "answer": 1,
+          "explanation": "sum of an empty iterable is zero."
+        }
+      ]
+    },
+    {
+      "day": 29,
+      "title": "Project testing and documentation",
+      "explanation": "Test valid inputs, boundary values and failure cases. Document limitations, setup and sample usage.",
+      "example": "def valid_amount(paise):\n    return isinstance(paise, int) and not isinstance(paise, bool) and paise > 0\nassert valid_amount(100)\nassert not valid_amount(0)\nprint(\"Checks passed\")",
+      "exercise": "Test your tracker with empty records, invalid values and a saved file. Write a README.",
+      "hint": "Keep test data separate from personal financial information.",
+      "quiz": [
+        {
+          "question": "Which test covers an edge case?",
+          "options": [
+            "Only normal inputs",
+            "Empty expense list",
+            "No assertions"
+          ],
+          "answer": 1,
+          "explanation": "An empty list is a meaningful boundary condition."
+        },
+        {
+          "question": "Which amount is invalid under the sample validator?",
+          "options": [
+            "0",
+            "100",
+            "250"
+          ],
+          "answer": 0,
+          "explanation": "Only strictly positive integer amounts are accepted."
+        }
+      ]
+    },
+    {
+      "day": 30,
+      "title": "Monthly assessment",
+      "explanation": "Demonstrate independent coding: explain your program, run tests and improve readability. Review mistakes before advancing.",
+      "example": "def category_total(items, category):\n    return sum(x[\"amount_paise\"] for x in items if x[\"category\"] == category)\nassert category_total([], \"Food\") == 0\nprint(\"Ready for review\")",
+      "exercise": "Rebuild a small expense tracker independently. Explain your design and solve three problems: palindrome, prime, word count.",
+      "hint": "Write pseudocode, test each function, then integrate. Share code for mentor feedback.",
+      "quiz": [
+        {
+          "question": "What best demonstrates mastery?",
+          "options": [
+            "Copying code",
+            "Watching tutorials only",
+            "Writing, testing and explaining code independently"
+          ],
+          "answer": 2,
+          "explanation": "Independent implementation and explanation demonstrate applied understanding."
+        },
+        {
+          "question": "What does category_total([], \"Food\") return?",
+          "options": [
+            "None",
+            "Error",
+            "0"
+          ],
+          "answer": 2,
+          "explanation": "No matching entries yields zero."
+        },
+        {
+          "question": "What is an instance?",
+          "options": [
+            "An object created from a class",
+            "A loop",
+            "A file path"
+          ],
+          "answer": 0,
+          "explanation": "An instance is a specific object."
+        },
+        {
+          "question": "What does self represent?",
+          "options": [
+            "The operating system",
+            "Current instance",
+            "All instances together"
+          ],
+          "answer": 1,
+          "explanation": "self is the object receiving the method call."
+        },
+        {
+          "question": "What is a test assertion?",
+          "options": [
+            "A comment",
+            "A password",
+            "A check of expected behavior"
+          ],
+          "answer": 2,
+          "explanation": "Assertions check an expected condition."
+        },
+        {
+          "question": "Which command saves a snapshot?",
+          "options": [
+            "git commit",
+            "git status",
+            "git init"
+          ],
+          "answer": 0,
+          "explanation": "commit creates a snapshot of staged changes."
+        },
+        {
+          "question": "What file documents your project?",
+          "options": [
+            ".env",
+            "README.md",
+            "password.txt"
+          ],
+          "answer": 1,
+          "explanation": "README.md explains a repository."
+        },
+        {
+          "question": "Which representation avoids binary float rounding for paise?",
+          "options": [
+            "float only",
+            "string only",
+            "Integer paise"
+          ],
+          "answer": 2,
+          "explanation": "Integer paise stores exact minor currency units."
+        },
+        {
+          "question": "Where should validation occur?",
+          "options": [
+            "Before storing",
+            "Only after deployment",
+            "Never"
+          ],
+          "answer": 0,
+          "explanation": "Reject invalid inputs before they enter storage."
+        },
+        {
+          "question": "Which test covers an edge case?",
+          "options": [
+            "Only normal inputs",
+            "Empty expense list",
+            "No assertions"
+          ],
+          "answer": 1,
+          "explanation": "An empty list is a meaningful boundary condition."
+        }
+      ]
+    }
+  ],
+  "diagnostic": [
+    {
+      "question": "What is a variable?",
+      "options": [
+        "A name referring to a value",
+        "A loop",
+        "An error",
+        "I don’t know"
+      ],
+      "answer": 0,
+      "explanation": "Review this topic in the roadmap if you missed it."
+    },
+    {
+      "question": "Output of 7 + 3 * 2?",
+      "options": [
+        "20",
+        "13",
+        "17",
+        "I don’t know"
+      ],
+      "answer": 1,
+      "explanation": "Review this topic in the roadmap if you missed it."
+    },
+    {
+      "question": "Default input() return type?",
+      "options": [
+        "int",
+        "str",
+        "bool",
+        "I don’t know"
+      ],
+      "answer": 1,
+      "explanation": "Review this topic in the roadmap if you missed it."
+    },
+    {
+      "question": "10 % 3 equals?",
+      "options": [
+        "3",
+        "1",
+        "0",
+        "I don’t know"
+      ],
+      "answer": 1,
+      "explanation": "Review this topic in the roadmap if you missed it."
+    },
+    {
+      "question": "Decision keyword?",
+      "options": [
+        "def",
+        "if",
+        "import",
+        "I don’t know"
+      ],
+      "answer": 1,
+      "explanation": "Review this topic in the roadmap if you missed it."
+    },
+    {
+      "question": "Iterations in range(5)?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "I don’t know"
+      ],
+      "answer": 1,
+      "explanation": "Review this topic in the roadmap if you missed it."
+    },
+    {
+      "question": "Which is mutable?",
+      "options": [
+        "tuple",
+        "string",
+        "list",
+        "I don’t know"
+      ],
+      "answer": 2,
+      "explanation": "Review this topic in the roadmap if you missed it."
+    },
+    {
+      "question": "Define a function with?",
+      "options": [
+        "function",
+        "def",
+        "create",
+        "I don’t know"
+      ],
+      "answer": 1,
+      "explanation": "Review this topic in the roadmap if you missed it."
+    },
+    {
+      "question": "What is a class?",
+      "options": [
+        "Object blueprint",
+        "Database row",
+        "Compiler",
+        "I don’t know"
+      ],
+      "answer": 0,
+      "explanation": "Review this topic in the roadmap if you missed it."
+    },
+    {
+      "question": "Worst case linear search?",
+      "options": [
+        "O(1)",
+        "O(n)",
+        "O(log n)",
+        "I don’t know"
+      ],
+      "answer": 1,
+      "explanation": "Review this topic in the roadmap if you missed it."
+    },
+    {
+      "question": "SQL retrieves rows using?",
+      "options": [
+        "INSERT",
+        "SELECT",
+        "DELETE",
+        "I don’t know"
+      ],
+      "answer": 1,
+      "explanation": "Review this topic in the roadmap if you missed it."
+    },
+    {
+      "question": "Primary key?",
+      "options": [
+        "Unique non-null identifier",
+        "Duplicate",
+        "Password",
+        "I don’t know"
+      ],
+      "answer": 0,
+      "explanation": "Review this topic in the roadmap if you missed it."
+    },
+    {
+      "question": "Web page appearance?",
+      "options": [
+        "HTML",
+        "CSS",
+        "SQL",
+        "I don’t know"
+      ],
+      "answer": 1,
+      "explanation": "Review this topic in the roadmap if you missed it."
+    },
+    {
+      "question": "API purpose?",
+      "options": [
+        "Software communication",
+        "Disk formatting",
+        "Passwords",
+        "I don’t know"
+      ],
+      "answer": 0,
+      "explanation": "Review this topic in the roadmap if you missed it."
+    },
+    {
+      "question": "Git purpose?",
+      "options": [
+        "Track code changes",
+        "Train models",
+        "Increase RAM",
+        "I don’t know"
+      ],
+      "answer": 0,
+      "explanation": "Review this topic in the roadmap if you missed it."
+    },
+    {
+      "question": "20% of 250?",
+      "options": [
+        "25",
+        "50",
+        "75",
+        "I don’t know"
+      ],
+      "answer": 1,
+      "explanation": "Review this topic in the roadmap if you missed it."
+    },
+    {
+      "question": "Supervised learning example?",
+      "options": [
+        "Labelled house prices",
+        "Unlabelled grouping",
+        "ZIP compression",
+        "I don’t know"
+      ],
+      "answer": 0,
+      "explanation": "Review this topic in the roadmap if you missed it."
+    },
+    {
+      "question": "AI hallucination?",
+      "options": [
+        "Unsupported or incorrect output",
+        "Software install",
+        "Always correct output",
+        "I don’t know"
+      ],
+      "answer": 0,
+      "explanation": "Review this topic in the roadmap if you missed it."
+    }
+  ],
+  "roadmap": [
+    {
+      "month": 1,
+      "title": "Python foundations",
+      "focus": "Variables, loops, functions, Git",
+      "outcome": "25 programs and a mini-project"
+    },
+    {
+      "month": 2,
+      "title": "OOP and DSA",
+      "focus": "Classes, testing, arrays, complexity",
+      "outcome": "Expense tracker"
+    },
+    {
+      "month": 3,
+      "title": "Databases and web",
+      "focus": "SQL, PostgreSQL, HTML/CSS/JS",
+      "outcome": "Database-driven app"
+    },
+    {
+      "month": 4,
+      "title": "Frontend engineering",
+      "focus": "React, TypeScript, accessible UI",
+      "outcome": "Portfolio website"
+    },
+    {
+      "month": 5,
+      "title": "Backend engineering",
+      "focus": "FastAPI, REST, authentication, testing",
+      "outcome": "Full-stack SmartSpend"
+    },
+    {
+      "month": 6,
+      "title": "Machine learning",
+      "focus": "NumPy, Pandas, statistics, evaluation",
+      "outcome": "RetailSense model"
+    },
+    {
+      "month": 7,
+      "title": "Deep learning",
+      "focus": "PyTorch, NLP, transformers",
+      "outcome": "Model prototype"
+    },
+    {
+      "month": 8,
+      "title": "Generative AI",
+      "focus": "LLMs, embeddings, RAG, pgvector",
+      "outcome": "DocuMind AI"
+    },
+    {
+      "month": 9,
+      "title": "AI agents",
+      "focus": "Tool calling, workflows, human approval",
+      "outcome": "BizPilot AI"
+    },
+    {
+      "month": 10,
+      "title": "Cloud and DevOps",
+      "focus": "Linux, Docker, AWS, CI/CD",
+      "outcome": "Deploy applications"
+    },
+    {
+      "month": 11,
+      "title": "MLOps and system design",
+      "focus": "Monitoring, security, evaluation",
+      "outcome": "CareerForge capstone"
+    },
+    {
+      "month": 12,
+      "title": "Placement preparation",
+      "focus": "DSA, interviews, portfolio, exam prep",
+      "outcome": "Apply for junior roles"
+    }
+  ],
+  "projects": [
+    {
+      "title": "SmartSpend",
+      "detail": "Full-stack expense tracker with authentication, budgets, reports and tests."
+    },
+    {
+      "title": "RetailSense AI",
+      "detail": "Sales forecasting with baselines, metrics and inventory dashboard."
+    },
+    {
+      "title": "DocuMind AI",
+      "detail": "Document Q&A with citations, tenant isolation and RAG evaluation."
+    },
+    {
+      "title": "BizPilot AI",
+      "detail": "Support workflow automation with human approval and audit logs."
+    },
+    {
+      "title": "CareerForge AI",
+      "detail": "Resume skill gap assistant with evaluation, CI/CD and deployment."
+    }
+  ],
+  "certifications": [
+    {
+      "title": "OCI AI Foundations Associate",
+      "detail": "Check free exam eligibility at https://www.oracle.com/education/certification/"
+    },
+    {
+      "title": "OCI Architect Associate",
+      "detail": "Verify current exam pricing at https://www.oracle.com/education/certification/"
+    },
+    {
+      "title": "AWS Machine Learning Engineer Associate",
+      "detail": "Prepare first; only book within budget with verified sponsorship. https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/"
+    },
+    {
+      "title": "AWS Developer Associate",
+      "detail": "Optional; verify voucher. https://aws.amazon.com/certification/"
+    },
+    {
+      "title": "AWS Solutions Architect Associate",
+      "detail": "Optional; verify voucher. https://aws.amazon.com/certification/"
+    },
+    {
+      "title": "Google Associate Cloud Engineer",
+      "detail": "Optional. https://cloud.google.com/learn/certification/cloud-engineer"
+    },
+    {
+      "title": "Microsoft Azure AI credentials",
+      "detail": "Verify active exams. https://learn.microsoft.com/credentials/"
+    }
+  ],
+  "freelance": [
+    {
+      "title": "Business website",
+      "detail": "Starter quote ₹3,000–10,000; local shops and tutors."
+    },
+    {
+      "title": "AI FAQ chatbot",
+      "detail": "Starter quote ₹5,000–15,000; approved knowledge base."
+    },
+    {
+      "title": "Workflow automation",
+      "detail": "Starter quote ₹4,000–20,000; human-reviewed office automation."
+    },
+    {
+      "title": "Document extraction",
+      "detail": "Starter quote ₹3,000–12,000; validation and privacy."
+    },
+    {
+      "title": "Custom AI app",
+      "detail": "Starter quote ₹10,000–30,000; tightly scoped internal tools."
+    }
+  ]
+}
